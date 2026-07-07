@@ -1,0 +1,1207 @@
+{
+ "50 West Brookline St, Boston, MA 02118": {
+  "lat": 42.332904,
+  "lng": -71.07566800000001,
+  "precision": "zip"
+ },
+ "255 Medford St, Charlestown, MA 02129": {
+  "lat": 42.375352,
+  "lng": -71.06723600000001,
+  "precision": "zip"
+ },
+ "200 D St, South Boston, MA 02127": {
+  "lat": 42.33354,
+  "lng": -71.048988,
+  "precision": "zip"
+ },
+ "1663 Columbia Rd, South Boston, MA 02127": {
+  "lat": 42.332907999999996,
+  "lng": -71.04916399999999,
+  "precision": "zip"
+ },
+ "20 South St, Jamaica Plain, MA 02130": {
+  "lat": 42.312808000000004,
+  "lng": -71.109924,
+  "precision": "zip"
+ },
+ "61 Woodruff Way, Mattapan, MA 02126": {
+  "lat": 42.274435999999994,
+  "lng": -71.10551600000001,
+  "precision": "zip"
+ },
+ "51 Geneva Ave, Dorchester, MA 02121": {
+  "lat": 42.299148,
+  "lng": -71.077228,
+  "precision": "zip"
+ },
+ "200 Heath St, Jamaica Plain, MA 02130": {
+  "lat": 42.31048800000001,
+  "lng": -71.11854000000001,
+  "precision": "zip"
+ },
+ "85 Olney St, Dorchester, MA 02121": {
+  "lat": 42.296692,
+  "lng": -71.08588400000001,
+  "precision": "zip"
+ },
+ "1179 River St, Hyde Park, MA 02136": {
+  "lat": 42.255815999999996,
+  "lng": -71.12298799999999,
+  "precision": "zip"
+ },
+ "1 Worrell St, Dorchester, MA 02122": {
+  "lat": 42.299092,
+  "lng": -71.081988,
+  "precision": "zip"
+ },
+ "35 Westville St, Dorchester, MA 02124": {
+  "lat": 42.291856,
+  "lng": -71.07017200000001,
+  "precision": "zip"
+ },
+ "100 Hebron St, Mattapan, MA 02126": {
+  "lat": 42.271732,
+  "lng": -71.0913,
+  "precision": "zip"
+ },
+ "125 Brookway Rd, Roslindale, MA 02131": {
+  "lat": 42.285976,
+  "lng": -71.128076,
+  "precision": "zip"
+ },
+ "5 Mildred Ave, Mattapan, MA 02126": {
+  "lat": 42.27758,
+  "lng": -71.0901,
+  "precision": "zip"
+ },
+ "30 North Bennet St, Boston, MA 02113": {
+  "lat": 42.368148,
+  "lng": -71.061832,
+  "precision": "zip"
+ },
+ "175 West Boundary Rd, West Roxbury, MA 02132": {
+  "lat": 42.27714,
+  "lng": -71.155764,
+  "precision": "zip"
+ },
+ "112 Paris St, East Boston, MA 02128": {
+  "lat": 42.364968,
+  "lng": -71.028044,
+  "precision": "zip"
+ },
+ "155 Talbot Ave, Dorchester, MA 02124": {
+  "lat": 42.295312,
+  "lng": -71.0681,
+  "precision": "zip"
+ },
+ "86 Boardman St, East Boston, MA 02128": {
+  "lat": 42.366367999999994,
+  "lng": -71.027076,
+  "precision": "zip"
+ },
+ "885 Washington St, Boston, MA 02111": {
+  "lat": 42.351963999999995,
+  "lng": -71.07464399999999,
+  "precision": "zip"
+ },
+ "1716 Centre St, West Roxbury, MA 02132": {
+  "lat": 42.280716,
+  "lng": -71.158452,
+  "precision": "zip"
+ },
+ "2730 Washington St, Roxbury, MA 02119": {
+  "lat": 42.324932,
+  "lng": -71.10585999999999,
+  "precision": "zip"
+ },
+ "1481 Tremont St, Roxbury, MA 02120": {
+  "lat": 42.332876,
+  "lng": -71.097048,
+  "precision": "zip"
+ },
+ "650 East Fourth St, South Boston, MA 02127": {
+  "lat": 42.331275999999995,
+  "lng": -71.04002799999999,
+  "precision": "zip"
+ },
+ "339 Dudley St, Roxbury, MA 02119": {
+  "lat": 42.327092,
+  "lng": -71.10288399999999,
+  "precision": "zip"
+ },
+ "105 Allston St, Allston, MA 02134": {
+  "lat": 42.350364,
+  "lng": -71.143484,
+  "precision": "zip"
+ },
+ "30 Sunnyside St, Jamaica Plain, MA 02130": {
+  "lat": 42.314104,
+  "lng": -71.11350800000001,
+  "precision": "zip"
+ },
+ "1530 Tremont St, Roxbury, MA 02120": {
+  "lat": 42.333732,
+  "lng": -71.092504,
+  "precision": "zip"
+ },
+ "419 Shawmut Ave, Boston, MA 02118": {
+  "lat": 42.334407999999996,
+  "lng": -71.07669200000001,
+  "precision": "zip"
+ },
+ "566 Columbus Ave, Boston, MA 02118": {
+  "lat": 42.338927999999996,
+  "lng": -71.07126000000001,
+  "precision": "zip"
+ },
+ "42 Charles St, Dorchester, MA 02122": {
+  "lat": 42.299916,
+  "lng": -71.084508,
+  "precision": "zip"
+ },
+ "500 Columbia Rd, Dorchester, MA 02125": {
+  "lat": 42.300644,
+  "lng": -71.080908,
+  "precision": "zip"
+ },
+ "650 Dudley St, Dorchester, MA 02125": {
+  "lat": 42.300276,
+  "lng": -71.085468,
+  "precision": "zip"
+ },
+ "5 Crawford St, Dorchester, MA 02121": {
+  "lat": 42.300868,
+  "lng": -71.07946,
+  "precision": "zip"
+ },
+ "100 West 2nd St, South Boston, MA 02127": {
+  "lat": 42.331379999999996,
+  "lng": -71.03524399999999,
+  "precision": "zip"
+ },
+ "3035 Washington St, Roxbury, MA 02119": {
+  "lat": 42.324052,
+  "lng": -71.093212,
+  "precision": "zip"
+ },
+ "260 Sumner St, East Boston, MA 02128": {
+  "lat": 42.363096,
+  "lng": -71.033812,
+  "precision": "zip"
+ },
+ "95 Marginal St, East Boston, MA 02128": {
+  "lat": 42.366831999999995,
+  "lng": -71.027492,
+  "precision": "zip"
+ },
+ "1 First Ave, Charlestown, MA 02129": {
+  "lat": 42.374008,
+  "lng": -71.06111600000001,
+  "precision": "zip"
+ },
+ "21 David G. Mugar Way, Boston, MA 02114": {
+  "lat": 42.358908,
+  "lng": -71.079648,
+  "precision": "zip"
+ },
+ "38 Everett St, Allston, MA 02134": {
+  "lat": 42.352827999999995,
+  "lng": -71.132828,
+  "precision": "zip"
+ },
+ "795 Columbus Ave, Roxbury, MA 02120": {
+  "lat": 42.328316,
+  "lng": -71.092984,
+  "precision": "zip"
+ },
+ "950 Blue Hill Ave, Dorchester, MA 02124": {
+  "lat": 42.294496,
+  "lng": -71.06778000000001,
+  "precision": "zip"
+ },
+ "Boston, MA 02118": {
+  "lat": 42.332423999999996,
+  "lng": -71.080932,
+  "precision": "zip"
+ },
+ "346 Congress St, Boston, MA 02210": {
+  "lat": 42.34974,
+  "lng": -71.055972,
+  "precision": "zip"
+ },
+ "1 Appleton St, Boston, MA 02116": {
+  "lat": 42.35112,
+  "lng": -71.08486400000001,
+  "precision": "zip"
+ },
+ "136 H St, South Boston, MA 02127": {
+  "lat": 42.336396,
+  "lng": -71.04534,
+  "precision": "zip"
+ },
+ "207 E St, South Boston, MA 02127": {
+  "lat": 42.3381,
+  "lng": -71.03425999999999,
+  "precision": "zip"
+ },
+ "20 Nonantum Rd, Brighton, MA 02135": {
+  "lat": 42.347752,
+  "lng": -71.16773599999999,
+  "precision": "zip"
+ },
+ "775 Huntington Ave, Boston, MA 02115": {
+  "lat": 42.346052,
+  "lng": -71.098296,
+  "precision": "zip"
+ },
+ "9 Fulda St, Roxbury, MA 02119": {
+  "lat": 42.327836,
+  "lng": -71.098188,
+  "precision": "zip"
+ },
+ "278 Bowdoin St, Dorchester, MA 02122": {
+  "lat": 42.294916,
+  "lng": -71.082812,
+  "precision": "zip"
+ },
+ "58 Berkeley St, Boston, MA 02116": {
+  "lat": 42.352336,
+  "lng": -71.079192,
+  "precision": "zip"
+ },
+ "1785 Columbus Ave, Roxbury, MA 02119": {
+  "lat": 42.321676,
+  "lng": -71.100236,
+  "precision": "zip"
+ },
+ "242 East Berkeley St, Boston, MA 02118": {
+  "lat": 42.334936,
+  "lng": -71.080084,
+  "precision": "zip"
+ },
+ "500 Walk Hill St, Mattapan, MA 02126": {
+  "lat": 42.274347999999996,
+  "lng": -71.096068,
+  "precision": "zip"
+ },
+ "15 Green St, Charlestown, MA 02129": {
+  "lat": 42.379744,
+  "lng": -71.07357200000001,
+  "precision": "zip"
+ },
+ "230 West Sixth St, South Boston, MA 02127": {
+  "lat": 42.334916,
+  "lng": -71.043036,
+  "precision": "zip"
+ },
+ "115 Warren St, Roxbury, MA 02119": {
+  "lat": 42.32766,
+  "lng": -71.10273199999999,
+  "precision": "zip"
+ },
+ "15 Talbot Ave, Dorchester, MA 02124": {
+  "lat": 42.289256,
+  "lng": -71.07186800000001,
+  "precision": "zip"
+ },
+ "10 Hazleton St, Mattapan, MA 02126": {
+  "lat": 42.274364,
+  "lng": -71.096012,
+  "precision": "zip"
+ },
+ "2 Dearborn St, Roxbury, MA 02119": {
+  "lat": 42.32358,
+  "lng": -71.105508,
+  "precision": "zip"
+ },
+ "Dorchester, MA 02124": {
+  "lat": 42.288912,
+  "lng": -71.083284,
+  "precision": "zip"
+ },
+ "30 Willow St, Chelsea, MA 02150": {
+  "lat": 42.39514,
+  "lng": -71.035388,
+  "precision": "zip"
+ },
+ "1135 Dorchester Ave, Dorchester, MA 02125": {
+  "lat": 42.300076,
+  "lng": -71.0811,
+  "precision": "zip"
+ },
+ "35 Deer St, Dorchester, MA 02125": {
+  "lat": 42.30118,
+  "lng": -71.084844,
+  "precision": "zip"
+ },
+ "65 Tainter St, Worcester, MA 01610": {
+  "lat": 42.247528,
+  "lng": -71.8096,
+  "precision": "zip"
+ },
+ "481 Carew St, Springfield, MA 01104": {
+  "lat": 42.126728,
+  "lng": -72.581,
+  "precision": "zip"
+ },
+ "100 Acorn St, Springfield, MA 01109": {
+  "lat": 42.11194,
+  "lng": -72.55234,
+  "precision": "zip"
+ },
+ "580 Meadow St, Chicopee, MA 01013": {
+  "lat": 42.148379999999996,
+  "lng": -72.61142,
+  "precision": "zip"
+ },
+ "70 Nick Cosmos Way, Holyoke, MA 01040": {
+  "lat": 42.204223999999996,
+  "lng": -72.63788,
+  "precision": "zip"
+ },
+ "28 West Silver St, Westfield, MA 01085": {
+  "lat": 42.124836,
+  "lng": -72.758972,
+  "precision": "zip"
+ },
+ "657 Middlesex St, Lowell, MA 01851": {
+  "lat": 42.630236000000004,
+  "lng": -71.344684,
+  "precision": "zip"
+ },
+ "136 Water St, Lawrence, MA 01841": {
+  "lat": 42.70962,
+  "lng": -71.167912,
+  "precision": "zip"
+ },
+ "55 Emerson St, Haverhill, MA 01830": {
+  "lat": 42.787576,
+  "lng": -71.0725,
+  "precision": "zip"
+ },
+ "25 North Common St, Lynn, MA 01902": {
+  "lat": 42.469727999999996,
+  "lng": -70.949096,
+  "precision": "zip"
+ },
+ "13 Hawthorne Blvd, Salem, MA 01970": {
+  "lat": 42.512187999999995,
+  "lng": -70.905068,
+  "precision": "zip"
+ },
+ "15 Dale Ct, Stoneham, MA 02180": {
+  "lat": 42.486176,
+  "lng": -71.104664,
+  "precision": "zip"
+ },
+ "1 Charles Gardner Ln, Woburn, MA 01801": {
+  "lat": 42.480732,
+  "lng": -71.162104,
+  "precision": "zip"
+ },
+ "19 Campbell Rd, Billerica, MA 01821": {
+  "lat": 42.548908000000004,
+  "lng": -71.2632,
+  "precision": "zip"
+ },
+ "Maynard, MA 01754": {
+  "lat": 42.433388,
+  "lng": -71.463512,
+  "precision": "zip"
+ },
+ "20 Exchange St, Waltham, MA 02451": {
+  "lat": 42.39736,
+  "lng": -71.24685199999999,
+  "precision": "zip"
+ },
+ "25 Whites Ave, Watertown, MA 02472": {
+  "lat": 42.368703999999994,
+  "lng": -71.185148,
+  "precision": "zip"
+ },
+ "60 Pond Ln, Arlington, MA 02474": {
+  "lat": 42.421304,
+  "lng": -71.16326799999999,
+  "precision": "zip"
+ },
+ "169 Pleasant St, Marlborough, MA 01752": {
+  "lat": 42.35358,
+  "lng": -71.55492000000001,
+  "precision": "zip"
+ },
+ "63 Fountain St, Framingham, MA 01702": {
+  "lat": 42.283,
+  "lng": -71.43409199999999,
+  "precision": "zip"
+ },
+ "Hudson, MA 01749": {
+  "lat": 42.393464,
+  "lng": -71.570764,
+  "precision": "zip"
+ },
+ "233 Warren Ave, Brockton, MA 02301": {
+  "lat": 42.076375999999996,
+  "lng": -71.036392,
+  "precision": "zip"
+ },
+ "31 Court St, Taunton, MA 02780": {
+  "lat": 41.901496,
+  "lng": -71.109208,
+  "precision": "zip"
+ },
+ "Plymouth, MA 02360": {
+  "lat": 41.908848000000006,
+  "lng": -70.6454,
+  "precision": "zip"
+ },
+ "803 Bedford St, Fall River, MA 02723": {
+  "lat": 41.696,
+  "lng": -71.129848,
+  "precision": "zip"
+ },
+ "166 Jenney St, New Bedford, MA 02740": {
+  "lat": 41.63566,
+  "lng": -70.94472,
+  "precision": "zip"
+ },
+ "Wareham, MA 02571": {
+  "lat": 41.750324,
+  "lng": -70.72308000000001,
+  "precision": "zip"
+ },
+ "31 Frank E Hicks Dr, Mashpee, MA 02649": {
+  "lat": 41.616004,
+  "lng": -70.485688,
+  "precision": "zip"
+ },
+ "55 Robinson Rd, Edgartown, MA 02539": {
+  "lat": 41.385988,
+  "lng": -70.54382,
+  "precision": "zip"
+ },
+ "61 Sparks Ave, Nantucket, MA 02554": {
+  "lat": 41.27518,
+  "lng": -70.09436,
+  "precision": "zip"
+ },
+ "365 Lindell Ave, Leominster, MA 01453": {
+  "lat": 42.523856,
+  "lng": -71.76291599999999,
+  "precision": "zip"
+ },
+ "Gardner, MA 01440": {
+  "lat": 42.574591999999996,
+  "lng": -71.988224,
+  "precision": "zip"
+ },
+ "16 Melville St, Pittsfield, MA 01201": {
+  "lat": 42.451028,
+  "lng": -73.25638000000001,
+  "precision": "zip"
+ },
+ "Webster, MA 01570": {
+  "lat": 42.05322,
+  "lng": -71.858312,
+  "precision": "zip"
+ },
+ "36 Wall St, Worcester, MA 01604": {
+  "lat": 42.252212,
+  "lng": -71.77668000000001,
+  "precision": "zip"
+ },
+ "326 Chandler St, Worcester, MA 01602": {
+  "lat": 42.273612,
+  "lng": -71.844188,
+  "precision": "zip"
+ },
+ "455 Main St, Worcester, MA 01608": {
+  "lat": 42.262672,
+  "lng": -71.802236,
+  "precision": "zip"
+ },
+ "24 Chatham St, Worcester, MA 01609": {
+  "lat": 42.279456,
+  "lng": -71.83182,
+  "precision": "zip"
+ },
+ "1 Salem Sq, Worcester, MA 01608": {
+  "lat": 42.260944,
+  "lng": -71.802764,
+  "precision": "zip"
+ },
+ "24 Pearl St, Milford, MA 01757": {
+  "lat": 42.151156,
+  "lng": -71.53852,
+  "precision": "zip"
+ },
+ "60 Main St, Whitinsville, MA 01588": {
+  "lat": 42.11446,
+  "lng": -71.665472,
+  "precision": "zip"
+ },
+ "112 Spruce St, Leominster, MA 01453": {
+  "lat": 42.526512,
+  "lng": -71.75421999999999,
+  "precision": "zip"
+ },
+ "33 Oak St, Springfield, MA 01109": {
+  "lat": 42.113948,
+  "lng": -72.551548,
+  "precision": "zip"
+ },
+ "3 Rutland St, Springfield, MA 01109": {
+  "lat": 42.113516,
+  "lng": -72.55838,
+  "precision": "zip"
+ },
+ "North Brookfield, MA 01535": {
+  "lat": 42.264084000000004,
+  "lng": -72.08313199999999,
+  "precision": "zip"
+ },
+ "1095 Main St, Springfield, MA 01103": {
+  "lat": 42.103988,
+  "lng": -72.585604,
+  "precision": "zip"
+ },
+ "Holyoke, MA 01040": {
+  "lat": 42.199464,
+  "lng": -72.626616,
+  "precision": "zip"
+ },
+ "Amherst, MA 01002": {
+  "lat": 42.367396,
+  "lng": -72.47602400000001,
+  "precision": "zip"
+ },
+ "15 Crissey Rd, Great Barrington, MA 01230": {
+  "lat": 42.192764000000004,
+  "lng": -73.360844,
+  "precision": "zip"
+ },
+ "Great Barrington, MA 01230": {
+  "lat": 42.192708,
+  "lng": -73.35916399999999,
+  "precision": "zip"
+ },
+ "127 Combs Rd, Easthampton, MA 01027": {
+  "lat": 42.269344000000004,
+  "lng": -72.673768,
+  "precision": "zip"
+ },
+ "472 West Mountain Rd, Lenox, MA 01240": {
+  "lat": 42.36116,
+  "lng": -73.27538,
+  "precision": "zip"
+ },
+ "113 Goodnow Rd, Princeton, MA 01541": {
+  "lat": 42.449104,
+  "lng": -71.887576,
+  "precision": "zip"
+ },
+ "2300 Washington St, Roxbury, MA 02119": {
+  "lat": 42.323516,
+  "lng": -71.100748,
+  "precision": "zip"
+ },
+ "20 Irving St, Worcester, MA 01609": {
+  "lat": 42.284512,
+  "lng": -71.836332,
+  "precision": "zip"
+ },
+ "1550 Main St, Springfield, MA 01103": {
+  "lat": 42.10566,
+  "lng": -72.59174800000001,
+  "precision": "zip"
+ },
+ "57 Suffolk St, Holyoke, MA 01040": {
+  "lat": 42.20032,
+  "lng": -72.62677599999999,
+  "precision": "zip"
+ },
+ "237 Essex St, Lawrence, MA 01840": {
+  "lat": 42.708,
+  "lng": -71.173592,
+  "precision": "zip"
+ },
+ "155 Merrimack St, Lowell, MA 01852": {
+  "lat": 42.63384,
+  "lng": -71.3085,
+  "precision": "zip"
+ },
+ "100 Bennett St, Lynn, MA 01905": {
+  "lat": 42.469136,
+  "lng": -70.976144,
+  "precision": "zip"
+ },
+ "417 Rock St, Fall River, MA 02720": {
+  "lat": 41.72137600000001,
+  "lng": -71.137728,
+  "precision": "zip"
+ },
+ "455 County St, New Bedford, MA 02740": {
+  "lat": 41.636788,
+  "lng": -70.944288,
+  "precision": "zip"
+ },
+ "43 Crescent St, Brockton, MA 02301": {
+  "lat": 42.07908,
+  "lng": -71.03938400000001,
+  "precision": "zip"
+ },
+ "500 Broadway, Chelsea, MA 02150": {
+  "lat": 42.392796,
+  "lng": -71.035844,
+  "precision": "zip"
+ },
+ "376 South St, Fitchburg, MA 01420": {
+  "lat": 42.576456,
+  "lng": -71.799476,
+  "precision": "zip"
+ },
+ "269 First St, Pittsfield, MA 01201": {
+  "lat": 42.455059999999996,
+  "lng": -73.255588,
+  "precision": "zip"
+ },
+ "141 Davis St, Greenfield, MA 01301": {
+  "lat": 42.603836,
+  "lng": -72.62865599999999,
+  "precision": "zip"
+ },
+ "125 Providence St, Worcester, MA 01604": {
+  "lat": 42.253172,
+  "lng": -71.78285600000001,
+  "precision": "zip"
+ },
+ "50 High St, Lynn, MA 01902": {
+  "lat": 42.471744,
+  "lng": -70.944544,
+  "precision": "zip"
+ },
+ "480 Hampden St, Holyoke, MA 01040": {
+  "lat": 42.205712,
+  "lng": -72.625856,
+  "precision": "zip"
+ },
+ "220 Worthen St, Lowell, MA 01852": {
+  "lat": 42.63068,
+  "lng": -71.309924,
+  "precision": "zip"
+ },
+ "165 East St, Pittsfield, MA 01201": {
+  "lat": 42.452692,
+  "lng": -73.25214,
+  "precision": "zip"
+ },
+ "Taunton, MA 02780": {
+  "lat": 41.908008,
+  "lng": -71.103944,
+  "precision": "zip"
+ },
+ "105 Spring St, Cambridge, MA 02141": {
+  "lat": 42.369332,
+  "lng": -71.081744,
+  "precision": "zip"
+ },
+ "5 Callender St, Cambridge, MA 02139": {
+  "lat": 42.368156,
+  "lng": -71.11136,
+  "precision": "zip"
+ },
+ "71 Cherry St, Cambridge, MA 02139": {
+  "lat": 42.361028,
+  "lng": -71.107696,
+  "precision": "zip"
+ },
+ "20 Sacramento St, Cambridge, MA 02138": {
+  "lat": 42.3804,
+  "lng": -71.129704,
+  "precision": "zip"
+ },
+ "119 Windsor St, Cambridge, MA 02139": {
+  "lat": 42.362692,
+  "lng": -71.11304000000001,
+  "precision": "zip"
+ },
+ "61 Willow St, Cambridge, MA 02141": {
+  "lat": 42.368627999999994,
+  "lng": -71.088184,
+  "precision": "zip"
+ },
+ "70 Rindge Ave, Cambridge, MA 02140": {
+  "lat": 42.396416,
+  "lng": -71.13368799999999,
+  "precision": "zip"
+ },
+ "51 Inman St, Cambridge, MA 02139": {
+  "lat": 42.365516,
+  "lng": -71.107336,
+  "precision": "zip"
+ },
+ "Cambridge, MA 02139": {
+  "lat": 42.366116,
+  "lng": -71.10912800000001,
+  "precision": "zip"
+ },
+ "275 Broadway, Somerville, MA 02145": {
+  "lat": 42.393364000000005,
+  "lng": -71.098924,
+  "precision": "zip"
+ },
+ "530 Mystic Ave, Somerville, MA 02145": {
+  "lat": 42.391812,
+  "lng": -71.094948,
+  "precision": "zip"
+ },
+ "Somerville, MA 02143": {
+  "lat": 42.384628,
+  "lng": -71.103216,
+  "precision": "zip"
+ },
+ "111 Arlington St, Medford, MA 02155": {
+  "lat": 42.41422,
+  "lng": -71.11402,
+  "precision": "zip"
+ },
+ "40 Aspinwall Ave, Brookline, MA 02446": {
+  "lat": 42.343564,
+  "lng": -71.128808,
+  "precision": "zip"
+ },
+ "133 Eliot St, Brookline, MA 02467": {
+  "lat": 42.314728,
+  "lng": -71.16798399999999,
+  "precision": "zip"
+ },
+ "11 Bartlett Rd, Winthrop, MA 02152": {
+  "lat": 42.375084,
+  "lng": -70.99024800000001,
+  "precision": "zip"
+ },
+ "671 High St, Dedham, MA 02026": {
+  "lat": 42.24570799999999,
+  "lng": -71.167732,
+  "precision": "zip"
+ },
+ "80 Carby St, Westwood, MA 02090": {
+  "lat": 42.21335199999999,
+  "lng": -71.213704,
+  "precision": "zip"
+ },
+ "35 Warren St, Lowell, MA 01852": {
+  "lat": 42.631424,
+  "lng": -71.295988,
+  "precision": "zip"
+ },
+ "37 Central Sq, Lynn, MA 01901": {
+  "lat": 42.460072,
+  "lng": -70.95305200000001,
+  "precision": "zip"
+ },
+ "35 Congress St, Salem, MA 01970": {
+  "lat": 42.513819999999996,
+  "lng": -70.907636,
+  "precision": "zip"
+ },
+ "168 Newbury St, Lawrence, MA 01841": {
+  "lat": 42.71422,
+  "lng": -71.17629600000001,
+  "precision": "zip"
+ },
+ "465 School St, Lowell, MA 01851": {
+  "lat": 42.632852,
+  "lng": -71.32946,
+  "precision": "zip"
+ },
+ "87 Perkins Row, Topsfield, MA 01983": {
+  "lat": 42.637532,
+  "lng": -70.95929600000001,
+  "precision": "zip"
+ },
+ "200 Middle St, Weymouth, MA 02189": {
+  "lat": 42.212944,
+  "lng": -70.93164399999999,
+  "precision": "zip"
+ },
+ "366 Palmer St, Quincy, MA 02169": {
+  "lat": 42.245636,
+  "lng": -70.99505599999999,
+  "precision": "zip"
+ },
+ "763 South First St, New Bedford, MA 02744": {
+  "lat": 41.609539999999996,
+  "lng": -70.92338000000001,
+  "precision": "zip"
+ },
+ "384 Underpass Rd, Brewster, MA 02631": {
+  "lat": 41.746408,
+  "lng": -70.077652,
+  "precision": "zip"
+ },
+ "Harwich, MA 02645": {
+  "lat": 41.696832,
+  "lng": -70.065292,
+  "precision": "zip"
+ },
+ "291 State Highway Route 6, South Wellfleet, MA 02663": {
+  "lat": 41.91432,
+  "lng": -69.994204,
+  "precision": "zip"
+ },
+ "345 Bone Hill Rd, Barnstable, MA 02630": {
+  "lat": 41.69554,
+  "lng": -70.305772,
+  "precision": "zip"
+ },
+ "Edgartown, MA 02539": {
+  "lat": 41.386244,
+  "lng": -70.535812,
+  "precision": "zip"
+ },
+ "208 South Great Rd, Lincoln, MA 01773": {
+  "lat": 42.42366,
+  "lng": -71.32259599999999,
+  "precision": "zip"
+ },
+ "280 Eliot St, Natick, MA 01760": {
+  "lat": 42.287436,
+  "lng": -71.360696,
+  "precision": "zip"
+ },
+ "10 Juniper Rd, Belmont, MA 02478": {
+  "lat": 42.392852,
+  "lng": -71.18818800000001,
+  "precision": "zip"
+ },
+ "293 Moose Hill Pkwy, Sharon, MA 02067": {
+  "lat": 42.106416,
+  "lng": -71.175372,
+  "precision": "zip"
+ },
+ "108 North St, Norfolk, MA 02056": {
+  "lat": 42.114748,
+  "lng": -71.33759599999999,
+  "precision": "zip"
+ },
+ "1904 Canton Ave, Milton, MA 02186": {
+  "lat": 42.257444,
+  "lng": -71.080532,
+  "precision": "zip"
+ },
+ "316 Huntington Ave, Boston, MA 02115": {
+  "lat": 42.3455,
+  "lng": -71.101664,
+  "precision": "zip"
+ },
+ "150 Third Ave, Charlestown, MA 02129": {
+  "lat": 42.378784,
+  "lng": -71.06330000000001,
+  "precision": "zip"
+ },
+ "776 Washington St, Dorchester, MA 02124": {
+  "lat": 42.291552,
+  "lng": -71.08145200000001,
+  "precision": "zip"
+ },
+ "215 Bremen St, East Boston, MA 02128": {
+  "lat": 42.367728,
+  "lng": -71.034292,
+  "precision": "zip"
+ },
+ "1137 River St, Hyde Park, MA 02136": {
+  "lat": 42.251951999999996,
+  "lng": -71.124444,
+  "precision": "zip"
+ },
+ "285 Martin Luther King Jr Blvd, Roxbury, MA 02119": {
+  "lat": 42.32618,
+  "lng": -71.09934,
+  "precision": "zip"
+ },
+ "615 Washington St, Brighton, MA 02135": {
+  "lat": 42.347328,
+  "lng": -71.168288,
+  "precision": "zip"
+ },
+ "8 Oak St West, Boston, MA 02116": {
+  "lat": 42.34820800000001,
+  "lng": -71.084536,
+  "precision": "zip"
+ },
+ "15 Bellevue St, West Roxbury, MA 02132": {
+  "lat": 42.278244,
+  "lng": -71.159836,
+  "precision": "zip"
+ },
+ "725 Lexington St, Waltham, MA 02452": {
+  "lat": 42.395188000000005,
+  "lng": -71.222024,
+  "precision": "zip"
+ },
+ "137 Lexington St, Woburn, MA 01801": {
+  "lat": 42.479724,
+  "lng": -71.168296,
+  "precision": "zip"
+ },
+ "766 Main St, Worcester, MA 01610": {
+  "lat": 42.24676,
+  "lng": -71.815992,
+  "precision": "zip"
+ },
+ "75 Shore Dr, Worcester, MA 01605": {
+  "lat": 42.292744,
+  "lng": -71.791704,
+  "precision": "zip"
+ },
+ "4 Valente Dr, Westborough, MA 01581": {
+  "lat": 42.266484,
+  "lng": -71.61842399999999,
+  "precision": "zip"
+ },
+ "108 Adams St, Leominster, MA 01453": {
+  "lat": 42.528,
+  "lng": -71.75408399999999,
+  "precision": "zip"
+ },
+ "55 Wallace Ave, Fitchburg, MA 01420": {
+  "lat": 42.580912,
+  "lng": -71.802028,
+  "precision": "zip"
+ },
+ "43 Everett St, Southbridge, MA 01550": {
+  "lat": 42.07696,
+  "lng": -72.03700400000001,
+  "precision": "zip"
+ },
+ "465 Main St, Brockton, MA 02301": {
+  "lat": 42.079304,
+  "lng": -71.04377600000001,
+  "precision": "zip"
+ },
+ "635 Plymouth St, East Bridgewater, MA 02333": {
+  "lat": 42.030804,
+  "lng": -70.94399999999999,
+  "precision": "zip"
+ },
+ "25 Elm St North, Easton, MA 02356": {
+  "lat": 42.056791999999994,
+  "lng": -71.121108,
+  "precision": "zip"
+ },
+ "61 East Grove St, Middleboro, MA 02346": {
+  "lat": 41.885728,
+  "lng": -70.90004,
+  "precision": "zip"
+ },
+ "200 Hedges Pond Rd, Plymouth, MA 02360": {
+  "lat": 41.909496000000004,
+  "lng": -70.65030399999999,
+  "precision": "zip"
+ },
+ "445 Central St, Stoughton, MA 02072": {
+  "lat": 42.122580000000006,
+  "lng": -71.1124,
+  "precision": "zip"
+ },
+ "176 Somerset Ave, Taunton, MA 02780": {
+  "lat": 41.903128,
+  "lng": -71.105544,
+  "precision": "zip"
+ },
+ "254 Essex St, Beverly, MA 01915": {
+  "lat": 42.561576,
+  "lng": -70.872716,
+  "precision": "zip"
+ },
+ "7 Gloucester Crossing Rd, Gloucester, MA 01930": {
+  "lat": 42.623808000000004,
+  "lng": -70.680404,
+  "precision": "zip"
+ },
+ "81 Winter St, Haverhill, MA 01830": {
+  "lat": 42.786776,
+  "lng": -71.077596,
+  "precision": "zip"
+ },
+ "110 County Rd, Ipswich, MA 01938": {
+  "lat": 42.68478,
+  "lng": -70.850088,
+  "precision": "zip"
+ },
+ "40 Leggs Hill Rd, Marblehead, MA 01945": {
+  "lat": 42.499039999999994,
+  "lng": -70.8705,
+  "precision": "zip"
+ },
+ "1 Sewall St, Salem, MA 01970": {
+  "lat": 42.512179999999994,
+  "lng": -70.90222,
+  "precision": "zip"
+ },
+ "259 Lynnfield St, Peabody, MA 01960": {
+  "lat": 42.535008000000005,
+  "lng": -70.96315200000001,
+  "precision": "zip"
+ },
+ "40 Neptune Blvd, Lynn, MA 01902": {
+  "lat": 42.470416,
+  "lng": -70.943936,
+  "precision": "zip"
+ },
+ "497 Main St, Melrose, MA 02176": {
+  "lat": 42.456868,
+  "lng": -71.064104,
+  "precision": "zip"
+ },
+ "298 Main St, Saugus, MA 01906": {
+  "lat": 42.46494,
+  "lng": -71.010412,
+  "precision": "zip"
+ },
+ "99 Dartmouth St, Malden, MA 02148": {
+  "lat": 42.43166,
+  "lng": -71.068876,
+  "precision": "zip"
+ },
+ "280 Merrimack St, Lawrence, MA 01843": {
+  "lat": 42.692788,
+  "lng": -71.158252,
+  "precision": "zip"
+ },
+ "129 Haverhill St, Methuen, MA 01844": {
+  "lat": 42.727688,
+  "lng": -71.187504,
+  "precision": "zip"
+ },
+ "165 Haverhill St, Andover, MA 01810": {
+  "lat": 42.650632,
+  "lng": -71.163868,
+  "precision": "zip"
+ },
+ "35 YMCA Dr, Lowell, MA 01852": {
+  "lat": 42.635312,
+  "lng": -71.304868,
+  "precision": "zip"
+ },
+ "79 Coddington St, Quincy, MA 02169": {
+  "lat": 42.250276,
+  "lng": -71.00648,
+  "precision": "zip"
+ },
+ "75 Mill St, Hanover, MA 02339": {
+  "lat": 42.119944000000004,
+  "lng": -70.860768,
+  "precision": "zip"
+ },
+ "2245 Iyannough Rd (Route 132), West Barnstable, MA 02668": {
+  "lat": 41.703752,
+  "lng": -70.375904,
+  "precision": "zip"
+ },
+ "25 South Water St, New Bedford, MA 02740": {
+  "lat": 41.637116,
+  "lng": -70.94436,
+  "precision": "zip"
+ },
+ "199 North Main St, Fall River, MA 02720": {
+  "lat": 41.714432,
+  "lng": -71.14224,
+  "precision": "zip"
+ },
+ "276 Gulf Rd, Dartmouth, MA 02748": {
+  "lat": 41.563916,
+  "lng": -70.982276,
+  "precision": "zip"
+ },
+ "33 Charge Pond Rd, Wareham, MA 02571": {
+  "lat": 41.75538,
+  "lng": -70.720832,
+  "precision": "zip"
+ },
+ "38 Reservation Rd, Mattapoisett, MA 02739": {
+  "lat": 41.663624,
+  "lng": -70.813016,
+  "precision": "zip"
+ },
+ "280 Old Connecticut Path, Framingham, MA 01701": {
+  "lat": 42.300244,
+  "lng": -71.423788,
+  "precision": "zip"
+ },
+ "45 East St, Hopkinton, MA 01748": {
+  "lat": 42.222848,
+  "lng": -71.533144,
+  "precision": "zip"
+ },
+ "67 Mechanic St, Foxboro, MA 02035": {
+  "lat": 42.068852,
+  "lng": -71.251636,
+  "precision": "zip"
+ },
+ "45 Forge Hill Rd, Franklin, MA 02038": {
+  "lat": 42.091436,
+  "lng": -71.40896,
+  "precision": "zip"
+ },
+ "300 Elmwood St, North Attleboro, MA 02760": {
+  "lat": 41.979484,
+  "lng": -71.333848,
+  "precision": "zip"
+ },
+ "276 Church St, Newton, MA 02458": {
+  "lat": 42.355072,
+  "lng": -71.186724,
+  "precision": "zip"
+ },
+ "63 North Main St, Attleboro, MA 02703": {
+  "lat": 41.927352,
+  "lng": -71.307324,
+  "precision": "zip"
+ },
+ "1500 Main St, Springfield, MA 01115": {
+  "lat": 42.105315999999995,
+  "lng": -72.59,
+  "precision": "zip"
+ },
+ "45 Post Office Park, Wilbraham, MA 01095": {
+  "lat": 42.122828,
+  "lng": -72.449392,
+  "precision": "zip"
+ },
+ "171 Pine St, Holyoke, MA 01040": {
+  "lat": 42.19912,
+  "lng": -72.62320799999999,
+  "precision": "zip"
+ },
+ "67 Court St, Westfield, MA 01085": {
+  "lat": 42.125044,
+  "lng": -72.753132,
+  "precision": "zip"
+ },
+ "286 Prospect St, Northampton, MA 01060": {
+  "lat": 42.320036,
+  "lng": -72.636732,
+  "precision": "zip"
+ },
+ "451 Main St, Greenfield, MA 01301": {
+  "lat": 42.603348000000004,
+  "lng": -72.61992,
+  "precision": "zip"
+ },
+ "292 North St, Pittsfield, MA 01201": {
+  "lat": 42.449612,
+  "lng": -73.25664400000001,
+  "precision": "zip"
+ },
+ "22 Brickyard Ct, North Adams, MA 01247": {
+  "lat": 42.693468,
+  "lng": -73.07836,
+  "precision": "zip"
+ },
+ "111R Edgartown-Vineyard Haven Rd, Vineyard Haven, MA 02568": {
+  "lat": 41.451168,
+  "lng": -70.59442,
+  "precision": "zip"
+ }
+}
